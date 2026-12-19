@@ -119,6 +119,7 @@
 - Published a post 'How to issue self-signed certificates for nginx for the default server'
 - Published a post 'Installing LEMP stack on Ubuntu 26.04 LTS'
 - Fixed a typo in a post
+- Added a new talk to the list of talks
 
 v2.0.0 - 2024-10-12
 -------------------

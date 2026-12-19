@@ -1,3 +1,8 @@
+- name: "Implementation of a management and tracking system for scientific seminars and conferences based on the CERN Indico platform"
+  ru-title: "Внедрение системы учёта и ведения научных семинаров и конференций на основе платформы CERN Indico"
+  place: "IMM UB RAS"
+  date: "2026-11-12"
+
 - name: "Dynamic dispatching of spatial queries in a heterogeneous SYCL environment based on an entropy-scale criterion"
   place: "36th International Conference GraphiCon 2026"
   date: "2026-09-23"
